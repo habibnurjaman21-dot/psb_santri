@@ -2,7 +2,7 @@
                    color: white;">
     <div class="container py-5">
         <div class="row g-4">
-            <div class="col-md-3">
+            <div class="col-md-4">
                 <div class="card border-0 h-100" style="background: rgba(255, 255, 255, 0.05); 
                                 border-radius: 15px; 
                                 backdrop-filter: blur(10px);">
@@ -23,7 +23,7 @@
                 </div>
             </div>
 
-            <div class="col-md-3">
+            <div class="col-md-4">
                 <div class="card border-0 h-100" style="background: rgba(255, 255, 255, 0.05); 
                                 border-radius: 15px; 
                                 backdrop-filter: blur(10px);">
@@ -45,29 +45,7 @@
                 </div>
             </div>
 
-            <div class="col-md-3">
-                <div class="card border-0 h-100" style="background: rgba(255, 255, 255, 0.05); 
-                                border-radius: 15px; 
-                                backdrop-filter: blur(10px);">
-                    <div class="card-header border-0 text-center py-3" style="background: linear-gradient(135deg, #2d5a27, #ffd700); 
-                                    border-radius: 15px 15px 0 0;">
-                        <h6 class="mb-0 fw-bold text-white">
-                            <i class="bi bi-people-fill me-2"></i>MITRA KERJA SAMA
-                        </h6>
-                    </div>
-                    <div class="card-body">
-                        <ul class="list-unstyled mb-0">
-                            <li class="mb-1"><i class="bi bi-building text-warning me-2"></i>BAZNAS BAZIZ</li>
-                            <li class="mb-1"><i class="bi bi-building text-warning me-2"></i>AL-FAUZ</li>
-                            <li class="mb-1"><i class="bi bi-building text-warning me-2"></i>Assalafy</li>
-                            <li class="mb-1"><i class="bi bi-building text-warning me-2"></i>As-Syafiiyah</li>
-                            <li class="mb-1"><i class="bi bi-building text-warning me-2"></i>PonPes Al-'Itqon</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-3">
+            <div class="col-md-4">
                 <div class="card border-0 h-100" style="background: rgba(255, 255, 255, 0.05); 
                                 border-radius: 15px; 
                                 backdrop-filter: blur(10px);">

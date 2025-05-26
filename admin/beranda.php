@@ -72,23 +72,6 @@ if ($_SESSION['stat_login'] != true) {
                                 </div>
                             </div>
 
-                            <p class="lead mb-4 opacity-90">
-                                <i class="bi bi-info-circle me-2"></i>
-                                Kelola sistem pendaftaran dan pantau statistik peserta dengan mudah.
-                                Bila ada kendala, jangan ragu untuk menghubungi pengembang.
-                            </p>
-
-                            <a class="btn btn-light btn-lg rounded-pill px-4 fw-semibold" target="_blank"
-                                href="https://api.whatsapp.com/send?phone=6281384566778&text=Permisi%20Kak%20Saya%20butuh%20bantuan%20nih%20..."
-                                style="background: linear-gradient(135deg, #25d366 0%, #128c7e 100%); 
-                                      border: none; 
-                                      color: white; 
-                                      transition: all 0.3s ease;
-                                      box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);" onmouseover="this.style.transform='translateY(-3px)'; 
-                                           this.style.boxShadow='0 8px 25px rgba(37, 211, 102, 0.4)'" onmouseout="this.style.transform='translateY(0)'; 
-                                          this.style.boxShadow='0 5px 15px rgba(37, 211, 102, 0.3)'">
-                                <i class="bi bi-whatsapp me-2"></i> Hubungi Pengembang
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -176,44 +159,8 @@ if ($_SESSION['stat_login'] != true) {
             </div>
         </div>
 
-        <!-- Health Protocol Section -->
-        <div class="container mb-5">
-            <div class="row align-items-center">
-                <div class="col-md-7">
-                    <div class="card border-0 shadow-lg" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); 
-                                border-radius: 20px; 
-                                border-left: 5px solid #ffd700;">
-                        <div class="card-body p-5">
-                            <div class="d-flex align-items-center mb-3">
-                                <div class="rounded-circle me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; 
-                                            background: linear-gradient(135deg, #dc3545, #c82333);
-                                            color: white;">
-                                    <i class="bi bi-shield-check fs-4"></i>
-                                </div>
-                                <h5 class="mb-0 fw-bold" style="color: #2d5a27;">
-                                    Hai <?php echo $_SESSION['nama'] ?>, Tetap Jaga Kesehatan!
-                                </h5>
-                            </div>
 
-                            <p class="text-muted mb-4 lh-lg">
-                                Meskipun situasi sudah membaik, tetap patuhi protokol kesehatan untuk
-                                keselamatan dan kenyamanan dalam bekerja. Gunakan masker, jaga jarak,
-                                dan selalu cuci tangan.
-                            </p>
 
-                            <div class="d-flex align-items-center">
-                                <i class="bi bi-check-circle-fill text-success me-2"></i>
-                                <small class="text-muted">Protokol kesehatan tetap dijalankan</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-5">
-                    <img src="../img/img2.svg" class="img-fluid" style="filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1)); 
-                                border-radius: 20px;">
-                </div>
-            </div>
-        </div>
     </div>
 
     <?php include('../_partials/admin/footer.php'); ?>
