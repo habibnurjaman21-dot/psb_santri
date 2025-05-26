@@ -1,0 +1,314 @@
+/* ===== AUTH ENHANCEMENT CSS ===== */
+/* Tambahan untuk halaman register yang sudah ada bootstrap */
+
+/* Background Enhancement */
+body {
+    background: linear-gradient(135deg, #1a5f3f 0%, #2d5a27 50%, #1a5f3f 100%);
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Background Pattern */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><defs><pattern id="islamic" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="30" cy="30" r="20" fill="none" stroke="rgba(255,215,0,0.08)" stroke-width="1"/><circle cx="30" cy="30" r="10" fill="none" stroke="rgba(255,215,0,0.05)" stroke-width="0.5"/></pattern></defs><rect width="100%" height="100%" fill="url(%23islamic)"/></svg>');
+    opacity: 0.3;
+    z-index: -1;
+}
+
+/* Card Enhancement */
+.card {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2d5a27, #4a7c59, #1a5f3f);
+    background-size: 200% 100%;
+    animation: gradient-move 3s ease infinite;
+}
+
+@keyframes gradient-move {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Form Title Enhancement */
+.card-title {
+    color: #2d3748;
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.card-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, #2d5a27, #1a5f3f);
+    border-radius: 2px;
+}
+
+/* Form Control Enhancement */
+.form-control {
+    border-radius: 12px !important;
+    border: 2px solid rgba(226, 232, 240, 0.8) !important;
+    background: rgba(247, 250, 252, 0.9) !important;
+    transition: all 0.3s ease !important;
+    padding: 0.85rem 1rem !important;
+}
+
+.form-control:focus {
+    border-color: #2d5a27 !important;
+    box-shadow: 0 0 0 0.2rem rgba(45, 90, 39, 0.15) !important;
+    background: rgba(255, 255, 255, 0.95) !important;
+    transform: translateY(-1px);
+}
+
+.form-control[readonly] {
+    background: rgba(241, 245, 249, 0.9) !important;
+    color: #6b7280 !important;
+}
+
+/* Select Enhancement */
+select.form-control {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e") !important;
+    background-position: right 0.75rem center !important;
+    background-repeat: no-repeat !important;
+    background-size: 1.5em 1.5em !important;
+    padding-right: 2.5rem !important;
+}
+
+/* Label Enhancement */
+label {
+    color: #374151;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Radio Button Enhancement */
+.form-check {
+    padding: 0.75rem 1rem;
+    margin: 0.25rem 0;
+    background: rgba(247, 250, 252, 0.7);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.form-check:hover {
+    background: rgba(45, 90, 39, 0.1);
+    transform: translateX(3px);
+    border-color: rgba(45, 90, 39, 0.2);
+}
+
+.form-check-input:checked {
+    background-color: #2d5a27 !important;
+    border-color: #2d5a27 !important;
+}
+
+.form-check-input:checked~.form-check-label {
+    color: #2d5a27;
+    font-weight: 600;
+}
+
+/* Button Enhancement */
+.btn-primary {
+    background: linear-gradient(135deg, #2d5a27 0%, #1a5f3f 100%) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 0.85rem 2rem !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(45, 90, 39, 0.3) !important;
+    background: linear-gradient(135deg, #1a5f3f 0%, #2d5a27 100%) !important;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 0.85rem 2rem !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(220, 53, 69, 0.3) !important;
+    background: linear-gradient(135deg, #c82333 0%, #a71e2a 100%) !important;
+}
+
+/* Section Spacing */
+section {
+    padding-top: 6rem;
+    padding-bottom: 4rem;
+}
+
+/* Address Section Enhancement */
+#data-alamat label:first-child {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2d5a27;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+#data-alamat label:first-child::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 2px;
+    background: linear-gradient(90deg, #2d5a27, #1a5f3f);
+}
+
+/* Form Group Enhancement */
+.form-group {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+/* Row Spacing */
+.row {
+    margin-bottom: 1rem;
+}
+
+/* Floating Animation */
+@keyframes float-gentle {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+.form-control:focus {
+    animation: float-gentle 0.3s ease;
+}
+
+/* Loading State */
+.btn.loading {
+    pointer-events: none;
+    position: relative;
+}
+
+.btn.loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@keyframes spin {
+    0% {
+        transform: translateY(-50%) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(-50%) rotate(360deg);
+    }
+}
+
+/* Responsive Enhancement */
+@media (max-width: 768px) {
+    .card {
+        margin: 1rem;
+        padding: 2rem 1.5rem;
+    }
+
+    section {
+        padding-top: 4rem;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Input Validation Visual */
+.form-control.is-valid {
+    border-color: #28a745 !important;
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+/* Smooth Transitions */
+* {
+    transition: all 0.3s ease;
+}
