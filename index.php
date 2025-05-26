@@ -53,7 +53,7 @@ $userlogin = isset($_SESSION['user_login']);
                             Informasi Pendaftaran</a></li>
                     <li class="nav-item"><a class="nav-link bi bi-bullseye" href="#visi-misi"> Visi & Misi</a></li>
                     <li class="nav-item"><a class="nav-link bi bi-file-person-fill" target="_blank"
-                            href="https://tpaassyifa.netlify.app/"> Tentang Kami</a></li>
+                            href="/user/tentang.php"> Tentang Kami</a></li>
                     <?php if ($userlogin == true): ; ?>
                         <li class="nav-item"><a class="nav-link bi bi-person-circle" href="user/index.php"> Dashboard
                                 Peserta</a></li>
