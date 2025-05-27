@@ -23,7 +23,8 @@ if ($_SESSION['user_login'] != true) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pendaftaran DAR EL RASYID</title>
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
     <!-- My Bootstrap Icon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
     <!-- Bootstrap CSS -->
@@ -44,7 +45,8 @@ if ($_SESSION['user_login'] != true) {
                     <center>
                         <div class="col-md-2">
                             <div class="card border-0 mx-auto">
-                                <img src="../img/Logo Assyifa2021.png" class="img-fluid rounded-start" alt="...">
+                                <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                                    class="img-fluid rounded-start" alt="...">
                             </div>
                         </div>
                     </center>

@@ -30,7 +30,8 @@ if (isset($_SESSION["stat_login"])) {
     <link rel="stylesheet" href="../css/auth.css">
 
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
@@ -91,8 +92,8 @@ if (isset($_SESSION["stat_login"])) {
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container">
             <a class="navbar-brand" href="#">
-                <img src="../img/Logo Assyifa2021.png" alt="" width="30" height="24"
-                    class="d-inline-block align-text-top">
+                <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                    alt="" width="30" height="24" class="d-inline-block align-text-top">
                 DAR EL RASYID
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
@@ -118,8 +119,8 @@ if (isset($_SESSION["stat_login"])) {
                 <div class="card shadow">
                     <div class="card-body p-4 p-sm-5">
                         <div class="text-center mb-4">
-                            <img src="../img/Logo Assyifa2021.png" alt="DAR EL RASYID" width="60" height="60"
-                                class="mb-3">
+                            <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                                alt="DAR EL RASYID" width="60" height="60" class="mb-3">
                             <h4 class="card-title">Login Admin</h4>
                             <p class="text-muted">Masuk ke sistem administrasi DAR EL RASYID</p>
                         </div>

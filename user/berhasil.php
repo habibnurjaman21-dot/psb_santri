@@ -17,7 +17,8 @@ if (!isset($_SESSION['id_pendaftaran'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pendaftaran DAR EL RASYID</title>
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- My Bootstrap Icon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
@@ -32,8 +33,8 @@ if (!isset($_SESSION['id_pendaftaran'])) {
     <nav class="navbar navbar-dark bg-dark fixed-top">
         <div class="container">
             <a class="navbar-brand" href="../index.php">
-                <img src="../img/Logo Assyifa2021.png" alt="" width="30" height="24"
-                    class="d-inline-block align-text-top">
+                <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                    alt="" width="30" height="24" class="d-inline-block align-text-top">
                 DAR EL RASYID
             </a>
         </div>

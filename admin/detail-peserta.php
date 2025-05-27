@@ -35,7 +35,8 @@ if (!$p) {
     <title>DAR EL RASYID - Detail Peserta</title>
 
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
@@ -205,7 +206,8 @@ if (!$p) {
                                     <div class="info-item">
                                         <label class="fw-semibold text-muted small">NAMA LENGKAP</label>
                                         <p class="mb-0 fw-bold fs-5" style="color: #2d5a27;">
-                                            <?php echo $p->nm_peserta ?></p>
+                                            <?php echo $p->nm_peserta ?>
+                                        </p>
                                     </div>
                                 </div>
                                 <div class="col-md-6">

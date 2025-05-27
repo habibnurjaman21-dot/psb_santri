@@ -19,7 +19,8 @@ $p = mysqli_fetch_object($peserta);
     <title>Cetak Bukti</title>
 
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="../css/bootstrap.min.css">
@@ -30,7 +31,8 @@ $p = mysqli_fetch_object($peserta);
     <nav class="navbar navbar-light bg-light">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">
-                <img src="../img/Logo Assyifa2021.png" alt="" width="100px" class="d-inline-block align-text-top">
+                <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                    alt="" width="100px" class="d-inline-block align-text-top">
             </a>
             <form class="d-flex">
                 <img src="../img/assyifa.png" alt="" width="100px" class="d-inline-block align-text-top">
@@ -45,7 +47,8 @@ $p = mysqli_fetch_object($peserta);
             </div>
             <div class="container">
                 <h5 class="card-title">Terima Kasih telah mendaftar</h5>
-                <p class="card-text">Kehadiran Anda sangat berarti untuk meningkatkan Visi & Misi kami dalam membangun karakter yang lebih baik.</p>
+                <p class="card-text">Kehadiran Anda sangat berarti untuk meningkatkan Visi & Misi kami dalam membangun
+                    karakter yang lebih baik.</p>
             </div>
         </div>
     </div>
@@ -64,9 +67,9 @@ $p = mysqli_fetch_object($peserta);
             <?php if ($p->status_terima == "Sedang direview") { ?>
                 <td><span class="badge rounded-pill bg-gray">Sedang direview</span></td>
             <?php } else if ($p->status_terima == "Diterima") { ?>
-                <td><span class="badge rounded-pill bg-success">Diterima</span></td>
+                    <td><span class="badge rounded-pill bg-success">Diterima</span></td>
             <?php } else { ?>
-                <td><span class="badge rounded-pill bg-danger">Tidak Diterima</span></td>
+                    <td><span class="badge rounded-pill bg-danger">Tidak Diterima</span></td>
             <?php } ?>
         </tr>
 

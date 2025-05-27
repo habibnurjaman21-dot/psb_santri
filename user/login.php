@@ -21,7 +21,8 @@ if (isset($_SESSION["user_login"])) {
     <title>Login - DAR EL RASYID</title>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

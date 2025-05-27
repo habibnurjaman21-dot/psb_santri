@@ -26,7 +26,9 @@ session_start();
     <title>Tentang Kami - DAR EL RASYID</title>
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" type="image/png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+        type="image/png" />
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -253,7 +255,8 @@ session_start();
                     border: 3px solid rgba(45, 90, 39, 0.2);
                     box-shadow: 0 15px 30px rgba(45, 90, 39, 0.2);
                 ">
-                    <img src="../img/Logo Assyifa2021.png" alt="Logo DAR EL RASYID" style="
+                    <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                        alt="Logo DAR EL RASYID" style="
                         width: 80px;
                         height: 80px;
                         object-fit: contain;

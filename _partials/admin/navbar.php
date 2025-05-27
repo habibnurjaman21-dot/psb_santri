@@ -12,8 +12,8 @@ $current_page = basename($_SERVER['PHP_SELF']);
         <a class="navbar-brand d-flex align-items-center" href="beranda.php"
             style="font-weight: 700; color: #ffd700; transition: all 0.3s ease;"
             onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-            <img src="../img/Logo Assyifa2021.png" alt="DAR EL RASYID" width="35" height="30"
-                class="d-inline-block align-text-top me-2 rounded-circle"
+            <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                alt="DAR EL RASYID" width="35" height="30" class="d-inline-block align-text-top me-2 rounded-circle"
                 style="border: 2px solid #ffd700; box-shadow: 0 2px 10px rgba(255,215,0,0.3);">
             <span class="fs-5">DAR EL RASYID</span>
         </a>

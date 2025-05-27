@@ -1,21 +1,22 @@
-<?php 
-    // Mengkaitkan file koneksi.php untuk menghubungkan database MySQL
-    include '../../config/koneksi.php';
+<?php
+// Mengkaitkan file koneksi.php untuk menghubungkan database MySQL
+include '../../config/koneksi.php';
 
-    // Membuat session start agar sessionnya berjalan
-    session_start();    
+// Membuat session start agar sessionnya berjalan
+session_start();
 
-    // Jika session status login tidak sama dengan true / tidak benar
-    if ($_SESSION['stat_login'] != true) {
+// Jika session status login tidak sama dengan true / tidak benar
+if ($_SESSION['stat_login'] != true) {
 
-        // Maka akan dialihkan ke halaman login kembali
-        header("Location: ../login.php");
+    // Maka akan dialihkan ke halaman login kembali
+    header("Location: ../login.php");
     exit;
-    }
+}
 ?>
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -23,90 +24,94 @@
     <title>Cetak Peserta</title>
 
     <!-- My Icon -->
-    <link rel="shortcut icon"  href="../../img/Logo Assyifa2021.png" />
-    
+    <link rel="shortcut icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='50' font-size='12' fill='%23000'%3EDAR EL RASYID%3C/text%3E%3C/svg%3E" />
+
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="../../css/bootstrap.min.css">
 
 </head>
+
 <body>
 
     <nav class="navbar navbar-light bg-light">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">
-            <img src="../../img/Logo Assyifa2021.png" alt="" width="100px" class="d-inline-block align-text-top">
+                <img src="../https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                    alt="" width="100px" class="d-inline-block align-text-top">
             </a>
             <form class="d-flex">
                 <img src="../../img/assyifa.png" alt="" width="100px" class="d-inline-block align-text-top">
             </form>
         </div>
     </nav>
-    
-            <h2 class="text-center">Laporan Calon Peserta</h2>
-            <table class="table table-borderless table-striped table-light mt-5 mb-5" border="0">
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>ID Pendaftaran</th>
-                        <th>Tahun Ajaran</th>
-                        <th>Jurusan</th>
-                        <th>Nama Lengkap</th>
-                        <th>Nilai Ijazah SD</th>
-                        <th>Nilai Ijazah SMP</th>
-                        <th>Nilai Ijazah SMK</th>
-                        <th>Tempat, Tanggal Lahir</th>
-                        <th>Jenis Kelamin</th>
-                        <th>Agama</th>
-                        <th>Alamat</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
 
-                <tbody>
-                <?php
+    <h2 class="text-center">Laporan Calon Peserta</h2>
+    <table class="table table-borderless table-striped table-light mt-5 mb-5" border="0">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>ID Pendaftaran</th>
+                <th>Tahun Ajaran</th>
+                <th>Jurusan</th>
+                <th>Nama Lengkap</th>
+                <th>Nilai Ijazah SD</th>
+                <th>Nilai Ijazah SMP</th>
+                <th>Nilai Ijazah SMK</th>
+                <th>Tempat, Tanggal Lahir</th>
+                <th>Jenis Kelamin</th>
+                <th>Agama</th>
+                <th>Alamat</th>
+                <th>Status</th>
+            </tr>
+        </thead>
 
-                    // Mendeklarasikan variable untuk menginputkan kedalam table data
-                    $no = 1;
-                    $list_peserta = mysqli_query($conn, "SELECT * FROM tb_pendaftaran");
+        <tbody>
+            <?php
 
-                    // Membuat perulangan while untuk menginputkan table data dan menampilkannya dalam satu list data
-                    while ($row = mysqli_fetch_array($list_peserta)) {
-                        
+            // Mendeklarasikan variable untuk menginputkan kedalam table data
+            $no = 1;
+            $list_peserta = mysqli_query($conn, "SELECT * FROM tb_pendaftaran");
+
+            // Membuat perulangan while untuk menginputkan table data dan menampilkannya dalam satu list data
+            while ($row = mysqli_fetch_array($list_peserta)) {
+
                 ?>
-                    <tr>
-                        <td><?php echo $no++ ?></td>
-                        <td><?php echo $row['id_pendaftaran']?></td>
-                        <td><?php echo $row['th_ajaran']?></td>
-                        <td><?php echo $row['jurusan']?></td>
-                        <td><?php echo $row['nm_peserta']?></td>
-                        <?php if($row['nilai_ijazah_sd'] == 0 || NULL):?>
-                            <td></td>
-                        <?php else:?>
-                        <td><?php echo $row['nilai_ijazah_sd']?></td>
-                        <?php endif;?>
+                <tr>
+                    <td><?php echo $no++ ?></td>
+                    <td><?php echo $row['id_pendaftaran'] ?></td>
+                    <td><?php echo $row['th_ajaran'] ?></td>
+                    <td><?php echo $row['jurusan'] ?></td>
+                    <td><?php echo $row['nm_peserta'] ?></td>
+                    <?php if ($row['nilai_ijazah_sd'] == 0 || NULL): ?>
+                        <td></td>
+                    <?php else: ?>
+                        <td><?php echo $row['nilai_ijazah_sd'] ?></td>
+                    <?php endif; ?>
 
-                        
-                        <?php if($row['nilai_ijazah_smp'] == 0 || NULL):?>
-                            <td></td>
-                        <?php else:?>
-                        <td><?php echo $row['nilai_ijazah_smp']?></td>
-                        <?php endif;?>
 
-                        
-                        <?php if($row['nilai_ijazah_smk'] == 0 || NULL):?>
-                            <td></td>
-                        <?php else:?>
-                        <td><?php echo $row['nilai_ijazah_smk']?></td>
-                        <?php endif;?>
-                        <td><?php echo $row['tmp_lahir'].', '.$row['tgl_lahir'] ?></td>
-                        <td><?php echo $row['jk']?></td>
-                        <td><?php echo $row['agama']?></td>
-                        <td><?php echo $row['alamat_jld'].' '.$row['alamat_keldeskec'].' '.$row['alamat_kab_kota'].''.$row['alamat_provinsi'];?></td>
-                        <td><span class="badge rounded-pill bg-success"><?php echo $row['status_terima']?></span></td>
-                    </tr>
-                    <?php } ?>
-                </tbody>
-            </table>
+                    <?php if ($row['nilai_ijazah_smp'] == 0 || NULL): ?>
+                        <td></td>
+                    <?php else: ?>
+                        <td><?php echo $row['nilai_ijazah_smp'] ?></td>
+                    <?php endif; ?>
+
+
+                    <?php if ($row['nilai_ijazah_smk'] == 0 || NULL): ?>
+                        <td></td>
+                    <?php else: ?>
+                        <td><?php echo $row['nilai_ijazah_smk'] ?></td>
+                    <?php endif; ?>
+                    <td><?php echo $row['tmp_lahir'] . ', ' . $row['tgl_lahir'] ?></td>
+                    <td><?php echo $row['jk'] ?></td>
+                    <td><?php echo $row['agama'] ?></td>
+                    <td><?php echo $row['alamat_jld'] . ' ' . $row['alamat_keldeskec'] . ' ' . $row['alamat_kab_kota'] . '' . $row['alamat_provinsi']; ?>
+                    </td>
+                    <td><span class="badge rounded-pill bg-success"><?php echo $row['status_terima'] ?></span></td>
+                </tr>
+            <?php } ?>
+        </tbody>
+    </table>
 
     <!-- My JS -->
     <script src="../../js/cetak-bukti.js"></script>
@@ -119,4 +124,5 @@
     <script src="../../js/bootstrap.min.js"></script>
 
 </body>
+
 </html>

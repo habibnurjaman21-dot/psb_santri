@@ -21,7 +21,8 @@ $b = mysqli_fetch_array($get_pembayaran);
     <title>Cetak Bukti</title>
 
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="../css/bootstrap.min.css">
@@ -32,7 +33,8 @@ $b = mysqli_fetch_array($get_pembayaran);
     <nav class="navbar navbar-light bg-light">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">
-                <img src="../img/Logo Assyifa2021.png" alt="" width="100px" class="d-inline-block align-text-top">
+                <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                    alt="" width="100px" class="d-inline-block align-text-top">
             </a>
             <form class="d-flex">
                 <img src="../img/assyifa.png" alt="" width="100px" class="d-inline-block align-text-top">
@@ -47,7 +49,8 @@ $b = mysqli_fetch_array($get_pembayaran);
             </div>
             <div class="container">
                 <h5 class="card-title">Terima Kasih telah mendaftar</h5>
-                <p class="card-text">Kehadiran Anda sangat berarti untuk meningkatkan Visi & Misi kami dalam membangun karakter yang lebih baik.</p>
+                <p class="card-text">Kehadiran Anda sangat berarti untuk meningkatkan Visi & Misi kami dalam membangun
+                    karakter yang lebih baik.</p>
             </div>
         </div>
     </div>
@@ -66,9 +69,9 @@ $b = mysqli_fetch_array($get_pembayaran);
             <?php if ($b['status_pembayaran'] == 0) { ?>
                 <td><span class="badge rounded-pill bg-gray">Belum Selesai</span></td>
             <?php } else if ($b['status_pembayaran'] == 1) { ?>
-                <td><span class="badge rounded-pill bg-success">Pembayaran Selesai</span></td>
+                    <td><span class="badge rounded-pill bg-success">Pembayaran Selesai</span></td>
             <?php } else { ?>
-                <td><span class="badge rounded-pill bg-danger">Belum Upload Pembayaran</span></td>
+                    <td><span class="badge rounded-pill bg-danger">Belum Upload Pembayaran</span></td>
             <?php } ?>
         </tr>
 

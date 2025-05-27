@@ -8,8 +8,8 @@ $is_logged_in = isset($_SESSION['user_login']) && $_SESSION['user_login'] === tr
     <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="../index.php"
             style="font-weight: 600; font-size: 1.2rem;">
-            <img src="../img/Logo Assyifa2021.png" alt="Logo DAR EL RASYID" width="40" height="32"
-                class="d-inline-block align-text-top me-3"
+            <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                alt="Logo DAR EL RASYID" width="40" height="32" class="d-inline-block align-text-top me-3"
                 style="border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);">
             <span style="background: linear-gradient(135deg, #ffd700, #ffed4e); 
                          -webkit-background-clip: text; 

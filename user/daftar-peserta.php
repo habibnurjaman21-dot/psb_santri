@@ -13,7 +13,8 @@ include '../config/koneksi.php';
     <title>Pendaftaran DAR EL RASYID</title>
 
     <!-- My Icon -->
-    <link rel="shortcut icon" href="../img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- My Jquery Data Tables CSS -->
     <!-- <link rel="stylesheet" href="../css/jquery.dataTables.min.css"> -->
