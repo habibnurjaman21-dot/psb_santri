@@ -526,8 +526,8 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800', 'Suasana Kelas Al-Quran', 'Santri sedang belajar membaca Al-Quran dengan khusyuk bersama ustadz')">
-                        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800"
+                        onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337527/IMG-20250526-WA0008_bal0xz.jpg', 'Suasana Kelas Al-Quran', 'Santri sedang belajar membaca Al-Quran dengan khusyuk bersama ustadz')">
+                        <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337527/IMG-20250526-WA0008_bal0xz.jpg"
                             alt="Kegiatan Belajar Al-Quran" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Suasana Kelas Al-Quran</h5>
@@ -541,8 +541,8 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800', 'Diskusi Kelompok', 'Santri berdiskusi dalam kelompok belajar')">
-                        <img src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=800"
+                        onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/IMG-20250526-WA0003_nyhwlf.jpg', 'Diskusi Kelompok', 'Santri berdiskusi dalam kelompok belajar')">
+                        <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/IMG-20250526-WA0003_nyhwlf.jpg"
                             alt="Diskusi Kelompok" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Diskusi Kelompok</h5>
@@ -610,9 +610,9 @@ session_start();
                             box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                             position: relative;
                         "
-                            onclick="openModal('https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800', 'Tahfidz Al-Quran', 'Kegiatan menghafal Al-Quran')">
-                            <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800" alt="Tahfidz"
-                                style="border-radius: 20px;">
+                            onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/WhatsApp_Image_2025-05-26_at_20.19.40_c21af625_zueib8.jpg', 'Tahfidz Al-Quran', 'Kegiatan menghafal Al-Quran')">
+                            <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/WhatsApp_Image_2025-05-26_at_20.19.40_c21af625_zueib8.jpg"
+                                alt="Tahfidz" style="border-radius: 20px;">
                             <div class="gallery-overlay">
                                 <h5 style="font-weight: 600; margin-bottom: 10px;">Tahfidz Al-Quran</h5>
                                 <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Kegiatan menghafal Al-Quran</p>
@@ -624,8 +624,8 @@ session_start();
                             box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                             position: relative;
                         "
-                            onclick="openModal('https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=800', 'Kajian Kitab', 'Santri mengkaji kitab kuning bersama ustadz')">
-                            <img src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=800"
+                            onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/IMG-20250526-WA0006_xbqkaz.jpg', 'Kajian Kitab', 'Santri mengkaji kitab kuning bersama ustadz')">
+                            <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/IMG-20250526-WA0006_xbqkaz.jpg"
                                 alt="Kajian Kitab" style="border-radius: 20px;">
                             <div class="gallery-overlay">
                                 <h5 style="font-weight: 600; margin-bottom: 10px;">Kajian Kitab</h5>
@@ -640,8 +640,8 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1598935821644-1d7ac3a4bdf5?w=800', 'Dzikir Bersama', 'Kegiatan dzikir dan doa bersama setelah sholat')">
-                        <img src="https://images.unsplash.com/photo-1598935821644-1d7ac3a4bdf5?w=800"
+                        onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/IMG-20250526-WA0004_qhqrcc.jpg', 'Dzikir Bersama', 'Kegiatan dzikir dan doa bersama setelah sholat')">
+                        <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337528/IMG-20250526-WA0004_qhqrcc.jpg"
                             alt="Dzikir Bersama" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Dzikir Bersama</h5>
@@ -678,9 +678,9 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800', 'Asrama Santri', 'Kamar asrama yang nyaman dan bersih')">
-                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" alt="Asrama"
-                            style="border-radius: 20px;">
+                        onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337526/IMG-20250526-WA0009_zbdctr.jpg', 'Asrama Santri', 'Kamar asrama yang nyaman dan bersih')">
+                        <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337526/IMG-20250526-WA0009_zbdctr.jpg"
+                            alt="Asrama" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Asrama Santri</h5>
                             <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Kamar asrama yang nyaman dan bersih
@@ -707,9 +707,9 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1541746972996-4e0b0f93e586?w=800', 'Lapangan Olahraga', 'Lapangan untuk kegiatan olahraga santri')">
-                        <img src="https://images.unsplash.com/photo-1541746972996-4e0b0f93e586?w=800" alt="Lapangan"
-                            style="border-radius: 20px;">
+                        onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337526/IMG-20250526-WA0011_fferzp.jpg', 'Lapangan Olahraga', 'Lapangan untuk kegiatan olahraga santri')">
+                        <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337526/IMG-20250526-WA0011_fferzp.jpg"
+                            alt="Lapangan" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Lapangan Olahraga</h5>
                             <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Lapangan untuk kegiatan olahraga</p>
@@ -721,9 +721,9 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800', 'Taman Pondok', 'Taman hijau yang asri di lingkungan pondok')">
-                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800" alt="Taman"
-                            style="border-radius: 20px;">
+                        onclick="openModal('https://res.cloudinary.com/dogk4myr7/image/upload/v1748337526/IMG-20250526-WA0010_sdmsxp.jpg', 'Taman Pondok', 'Taman hijau yang asri di lingkungan pondok')">
+                        <img src="https://res.cloudinary.com/dogk4myr7/image/upload/v1748337526/IMG-20250526-WA0010_sdmsxp.jpg"
+                            alt="Taman" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Taman Pondok</h5>
                             <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Taman hijau yang asri</p>
