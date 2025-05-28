@@ -37,7 +37,8 @@ $b = mysqli_fetch_array($get_pembayaran);
                     alt="" width="100px" class="d-inline-block align-text-top">
             </a>
             <form class="d-flex">
-                <img src="../img/assyifa.png" alt="" width="100px" class="d-inline-block align-text-top">
+                <img src="../https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png"
+                    alt="" width="100px" class="d-inline-block align-text-top">
             </form>
         </div>
     </nav>

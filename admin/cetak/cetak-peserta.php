@@ -41,7 +41,8 @@ if ($_SESSION['stat_login'] != true) {
                     alt="" width="100px" class="d-inline-block align-text-top">
             </a>
             <form class="d-flex">
-                <img src="../../img/assyifa.png" alt="" width="100px" class="d-inline-block align-text-top">
+                <link rel="shortcut icon"
+                    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='50' font-size='12' fill='%23000'%3EDAR EL RASYID%3C/text%3E%3C/svg%3E" />
             </form>
         </div>
     </nav>

@@ -20,7 +20,8 @@ $userlogin = isset($_SESSION['user_login']);
     <meta name="author" content="" />
     <title>Pendaftaran Santri TPA</title>
     <!-- My Icon -->
-    <link rel="shortcut icon" href="img/Logo Assyifa2021.png" />
+    <link rel="shortcut icon"
+        href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- My Bootstrap Icon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
@@ -450,7 +451,7 @@ $userlogin = isset($_SESSION['user_login']);
                             <i class="bi bi-card-list text-primary mb-2"></i>
                             <h4 class="text-uppercase m-0">Email</h4>
                             <hr class="my-4 mx-auto" />
-                            <div class="small text-black-50"><a href="#!">tpaassyifa@gmail.com</a></div>
+                            <div class="small text-black-50"><a href="#!">Darel@gmail.com</a></div>
                         </div>
                     </div>
                 </div>

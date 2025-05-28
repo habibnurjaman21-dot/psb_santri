@@ -1064,7 +1064,7 @@ try {
                             Tim support kami siap membantu Anda 24/7
                         </p>
                         <div style="display: flex; flex-direction: column; gap: 10px;">
-                            <a href="mailto:support@tpa-assyifa.com" style="
+                            <a href="mailto:darelrasyid@gmail.com" style="
                                 background: rgba(45, 90, 39, 0.1);
                                 color: #2d5a27;
                                 border: 2px solid #2d5a27;

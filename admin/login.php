@@ -214,7 +214,7 @@ if (isset($_SESSION["stat_login"])) {
                                 <i class="bi bi-telephone"></i> 0813-8456-6778
                             </li>
                             <li class="mb-2">
-                                <i class="bi bi-envelope"></i> tpaassyifa@gmail.com
+                                <i class="bi bi-envelope"></i> darelrasyid@gmail.com
                             </li>
                         </ul>
                     </div>

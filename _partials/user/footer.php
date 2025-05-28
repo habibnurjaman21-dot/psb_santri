@@ -63,7 +63,7 @@
                                 </a>
                             </li>
                             <li>
-                                <a href="mailto:tpaassyifa@gmail.com" class="text-decoration-none">
+                                <a href="mailto:darelrasyid@gmail.com" class="text-decoration-none">
                                     <i class="bi bi-envelope text-info me-2"></i>darelrasyid@gmail.com
                                 </a>
                             </li>

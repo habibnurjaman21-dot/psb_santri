@@ -115,7 +115,7 @@ if (!isset($_SESSION['id_pendaftaran'])) {
                 <ul class="list-group">
                     <li class="list-group-item active bg-secondary">Hubungi Kami</li>
                     <li class="list-group-item">0813-8456-6778</li>
-                    <li class="list-group-item">tpaassyifa@gmail.com</li>
+                    <li class="list-group-item">darelrasyid@gmail.com</li>
                 </ul>
             </div>
 
