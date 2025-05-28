@@ -196,18 +196,6 @@ if (isset($_SESSION["stat_login"])) {
                 </div>
                 <div class="col-md-3">
                     <div class="mb-3">
-                        <h6 class="text-uppercase mb-3" style="color: #ffd700;">Mitra Kerja Sama</h6>
-                        <ul class="list-unstyled">
-                            <li class="mb-1">• Baznas Baziz</li>
-                            <li class="mb-1">• AL-Fauz</li>
-                            <li class="mb-1">• Assalafy</li>
-                            <li class="mb-1">• As-Syafiiyah</li>
-                            <li class="mb-1">• PonPes Al-'Itqon</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="mb-3">
                         <h6 class="text-uppercase mb-3" style="color: #ffd700;">Hubungi Kami</h6>
                         <ul class="list-unstyled">
                             <li class="mb-2">
