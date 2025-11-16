@@ -36,22 +36,17 @@ if (isset($_POST['submit'])) {
     $nilai_ijazah_sd = $_POST['nilai_sd'];
 
     // ijazah SMP
-    $rand3 = rand();
-    $ekstensi3 = array('pdf');
-    $filename3 = $_FILES['ijazah_smp']['name'];
-    $ukuran3 = $_FILES['ijazah_smp']['size'];
-    $ext3 = pathinfo($filename3, PATHINFO_EXTENSION);
-    $berkas_ijazah_smp = $rand3 . '_' . $filename3;
-    $nilai_ijazah_smp = $_POST['nilai_smp'];
+   $rand3 = uniqid();
+   $filename3 = $_FILES['ijazah_smp']['name'];
+    // Bersihkan nama file dari spasi dan karakter aneh
+   $safe_filename = preg_replace("/[^a-zA-Z0-9\._-]/", "_", $filename3);
+   $berkas_ijazah_smp = $rand3 . '_' . $safe_filename;
+   $ukuran3 = $_FILES['ijazah_smp']['size'];
+   $ext3 = pathinfo($filename3, PATHINFO_EXTENSION);
+   $nilai_ijazah_smp = $_POST['nilai_smp'];
 
-    // ijazah SMK
-    $rand4 = rand();
-    $ekstensi4 = array('pdf');
-    $filename4 = $_FILES['ijazah_smk']['name'];
-    $ukuran4 = $_FILES['ijazah_smk']['size'];
-    $ext4 = pathinfo($filename4, PATHINFO_EXTENSION);
-    $berkas_ijazah_smk = $rand4 . '_' . $filename4;
-    $nilai_ijazah_smk = $_POST['nilai_smk'];
+// Simpan $berkas_ijazah_smp ke database dan pindahkan file ke folder ijazah
+
 
     if ($_FILES['ijazah_sd']['name'] != NULL && $_FILES['ijazah_smp']['name'] != NULL && $_FILES['ijazah_smk']['name'] != NULL) {
         // Jika Isi data Lengkap
@@ -62,8 +57,7 @@ if (isset($_POST['submit'])) {
         if ($input):
             move_uploaded_file($_FILES['foto']['tmp_name'], '../foto/' . $rand . '_' . $filename);
             move_uploaded_file($_FILES['ijazah_sd']['tmp_name'], '../ijazah/' . $rand2 . '_' . $filename2);
-            move_uploaded_file($_FILES['ijazah_smp']['tmp_name'], '../ijazah/' . $rand3 . '_' . $filename3);
-            move_uploaded_file($_FILES['ijazah_smk']['tmp_name'], '../ijazah/' . $rand4 . '_' . $filename4);
+            move_uploaded_file($_FILES['ijazah_smp']['tmp_name'], '../ijazah/' . $rand3 . '_' . $safe_filename);
             echo '<script>alert("Berhasil Mengupload File");</script>';
             echo '<script>window.location="index.php"</script>';
             // Jika gagal menginsert data siswa maka tampilkan kata huft, dan tampilkan errornya kenapa
@@ -95,7 +89,7 @@ if (isset($_POST['submit'])) {
         if ($input):
             move_uploaded_file($_FILES['foto']['tmp_name'], '../foto/' . $rand . '_' . $filename);
             move_uploaded_file($_FILES['ijazah_sd']['tmp_name'], '../ijazah/' . $rand2 . '_' . $filename2);
-            move_uploaded_file($_FILES['ijazah_smp']['tmp_name'], '../ijazah/' . $rand2 . '_' . $filename3);
+            move_uploaded_file($_FILES['ijazah_smp']['tmp_name'], '../ijazah/' . $rand3 . '_' . $safe_filename);
             echo '<script>alert("Berhasil Mengupload File");</script>';
             echo '<script>window.location="index.php"</script>';
             // Jika gagal menginsert data siswa maka tampilkan kata huft, dan tampilkan errornya kenapa
@@ -115,7 +109,7 @@ if (isset($_POST['submit'])) {
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Berkas Persyaratan Peserta Santri TPA</title>
+    <title>Berkas Persyaratan Peserta Pesantren DAR EL RASYID</title>
     <!-- My Icon -->
     <link rel="shortcut icon"
         href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
@@ -534,82 +528,7 @@ if (isset($_POST['submit'])) {
                                 </div>
                             </div>
                         </div>
-
-                        <!-- Ijazah SMK Section -->
-                        <div style="margin-bottom: 40px;">
-                            <div style="
-                                background: linear-gradient(135deg, rgba(23, 162, 184, 0.1), rgba(19, 132, 150, 0.05));
-                                border-radius: 20px;
-                                padding: 30px;
-                                border: 1px solid rgba(23, 162, 184, 0.1);
-                            ">
-                                <h5 style="
-                                    color: #17a2b8;
-                                    font-family: 'Poppins', sans-serif;
-                                    font-weight: 600;
-                                    margin: 0 0 20px 0;
-                                    display: flex;
-                                    align-items: center;
-                                    gap: 10px;
-                                    font-size: 1.3rem;
-                                ">
-                                    <i class="bi bi-file-earmark-text-fill" style="color: #17a2b8;"></i>
-                                    Ijazah SMA/SMK <span style="color: #6c757d; font-size: 0.9rem;">(Opsional)</span>
-                                </h5>
-                                <div class="row">
-                                    <div class="col-md-6 mb-3">
-                                        <label for="ijazah_smk" style="
-                                            font-weight: 600;
-                                            color: #17a2b8;
-                                            margin-bottom: 10px;
-                                            display: block;
-                                        ">Berkas Ijazah SMA/SMK</label>
-                                        <input type="file" name="ijazah_smk" class="form-control berkas"
-                                            autocomplete="on" id="berkas_smk"
-                                            onchange="return validasiEkstensiIjazahSMK()" style="
-                                            padding: 15px;
-                                            font-size: 1rem;
-                                        ">
-                                        <div style="
-                                            color: #6c757d;
-                                            font-size: 0.875rem;
-                                            margin-top: 8px;
-                                            display: flex;
-                                            align-items: center;
-                                            gap: 5px;
-                                        ">
-                                            <i class="bi bi-info-circle"></i>
-                                            Format: PDF (Maksimal 5MB)
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6 mb-3">
-                                        <label for="nilai_smk" style="
-                                            font-weight: 600;
-                                            color: #17a2b8;
-                                            margin-bottom: 10px;
-                                            display: block;
-                                        ">Nilai Ijazah SMA/SMK</label>
-                                        <input type="number" name="nilai_smk" class="form-control" min="75" max="100"
-                                            autocomplete="on" style="
-                                            padding: 15px;
-                                            font-size: 1rem;
-                                        ">
-                                        <div style="
-                                            color: #6c757d;
-                                            font-size: 0.875rem;
-                                            margin-top: 8px;
-                                            display: flex;
-                                            align-items: center;
-                                            gap: 5px;
-                                        ">
-                                            <i class="bi bi-info-circle"></i>
-                                            Nilai minimal 75, maksimal 100
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
+                        
                         <!-- Button Section -->
                         <div style="
                             display: flex;

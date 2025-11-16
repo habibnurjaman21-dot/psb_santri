@@ -18,7 +18,7 @@ $userlogin = isset($_SESSION['user_login']);
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <meta name="description" content="" />
     <meta name="author" content="" />
-    <title>Pendaftaran Santri TPA</title>
+    <title>Pendaftaran Pesantren DAR EL RASYID</title>
     <!-- My Icon -->
     <link rel="shortcut icon"
         href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
@@ -39,7 +39,7 @@ $userlogin = isset($_SESSION['user_login']);
     <!-- Navigation-->
     <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
         <div class="container px-4 px-lg-5">
-            <a class="navbar-brand" href="#page-top">Pendaftaran Santri TPA</a>
+            <a class="navbar-brand" href="#page-top">Pendaftaran Pesantren DAR EL RASYID</a>
             <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
                 aria-label="Toggle navigation">
@@ -54,7 +54,7 @@ $userlogin = isset($_SESSION['user_login']);
                             Informasi Pendaftaran</a></li>
                     <li class="nav-item"><a class="nav-link bi bi-bullseye" href="#visi-misi"> Visi & Misi</a></li>
                     <li class="nav-item"><a class="nav-link bi bi-file-person-fill" target="_blank"
-                            href="/user/tentang.php"> Tentang Kami</a></li>
+                            href="./user/tentang.php"> Tentang Kami</a></li>
                     <?php if ($userlogin == true): ; ?>
                         <li class="nav-item"><a class="nav-link bi bi-person-circle" href="user/index.php"> Dashboard
                                 Peserta</a></li>
@@ -72,7 +72,7 @@ $userlogin = isset($_SESSION['user_login']);
         <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
             <div class="d-flex justify-content-center">
                 <div class="text-center">
-                    <h1 class="mx-auto my-0 text-uppercase">Pendaftaran Santri TPA</h1>
+                    <h1 class="mx-auto my-0 text-uppercase">Pendaftaran Pesantren DAR EL RASYID</h1>
                     <h2 class="text-white-50 mx-auto mt-2 mb-5">Bersama kami membangun kesadaran beragama menuju
                         generasi islami.</h2>
                     <a class="btn btn-primary rounded-pill" href="user/register.php">Gabung</a>
@@ -475,7 +475,7 @@ $userlogin = isset($_SESSION['user_login']);
 
     <!-- Footer-->
     <footer class="footer bg-black small text-center text-white-50">
-        <div class="container px-4 px-lg-5">Copyright &copy; Bahrul Anwar 2022</div>
+        <div class="container px-4 px-lg-5">Copyright &copy; DAR EL RASYID 2025</div>
     </footer>
 
     <!-- Bootstrap core JS-->

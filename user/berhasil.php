@@ -101,20 +101,11 @@ if (!isset($_SESSION['id_pendaftaran'])) {
                     </li>
                 </ul>
             </div>
-            <div class="col-md-3">
-                <ul class="list-group">
-                    <li class="list-group-item active bg-secondary">Mitra Kerja Sama</li>
-                    <li class="list-group-item">Baznas Baziz</li>
-                    <li class="list-group-item">AL-Fauz</li>
-                    <li class="list-group-item">Assalafy</li>
-                    <li class="list-group-item">As-Syafiiyah</li>
-                    <li class="list-group-item">PonPes Al-'Itqon</li>
-                </ul>
-            </div>
+
             <div class="col-md-3">
                 <ul class="list-group">
                     <li class="list-group-item active bg-secondary">Hubungi Kami</li>
-                    <li class="list-group-item">0813-8456-6778</li>
+                    <li class="list-group-item">+6281268089007‬ </li>
                     <li class="list-group-item">darelrasyid@gmail.com</li>
                 </ul>
             </div>
@@ -126,7 +117,7 @@ if (!isset($_SESSION['id_pendaftaran'])) {
     </footer>
 
     <div class="copyright text-center text-white font-weight-bold bg-dark p-2">
-        <p>Bahrul Anwar &copy; 2022</p>
+        <p>DAR EL RASYID &copy; 2025</p>
     </div>
 
     <!-- Option 1: Bootstrap Bundle with Popper -->

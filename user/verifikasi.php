@@ -35,18 +35,18 @@ try {
     $mail->isSMTP();                                      // Set mailer to use SMTP
     $mail->Host = 'smtp.gmail.com';  // Specify main and backup SMTP servers
     $mail->SMTPAuth = true;                               // Enable SMTP authentication
-    $mail->Username = 'psbassyifa@gmail.com';                 // SMTP username
-    $mail->Password = 'yhvoextarlsttvwa';                           // SMTP password
+    $mail->Username = 'moonkssmons@gmail.com';                 // SMTP username
+    $mail->Password = 'lune aecu iwlb nura';                          // SMTP password
     $mail->SMTPSecure = 'ssl';                            // Enable TLS encryption, `ssl` also accepted
     $mail->Port = 465;                                    // TCP port to connect to
     //Recipients
-    $mail->setFrom('psbassyifa@gmail.com', 'yhvoextarlsttvwa');
+    $mail->setFrom('moonkssmons@gmail.com', 'Dar El Rasyid');
     $mail->addAddress($email, 'admin');     // Add a recipient
     //Content
     $mail->isHTML(true);                                  // Set email format to HTML
     $mail->Subject = 'Verifikasi Akun, DAR EL RASYID';
     $mail->Body = "Untuk mengaktifkan akun anda silahkan klik link dibawah ini.
-    <a href='http://localhost/psb/user/aktivasi.php?t=" . $token . "'>http://localhost/psb/user/aktivasi.php?t=" . $token . "</a>  ";
+    <a href='http://localhost/psb_santri/user/aktivasi.php?t=" . $token . ">http://localhost/psb_santri/user/aktivasi.php?t=" . $token . "</a>  ";
     $mail->AltBody = 'Pesan dari admin PMB';
     $mail->send();
     echo "<script>alert('Kode Verifikasi Sudah Terkirim, Mohon cek email Anda')</script>";

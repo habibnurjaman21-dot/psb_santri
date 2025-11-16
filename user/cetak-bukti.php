@@ -115,13 +115,7 @@ $p = mysqli_fetch_object($peserta);
             <td><?php echo $p->nilai_ijazah_smp ?></td>
         </tr>
 
-        <tr>
-            <td>Nilai Ijazah SMK</td>
-            <td>:</td>
-            <!-- Mencetak nilai -->
-            <td><?php echo $p->nilai_ijazah_smk ?></td>
-        </tr>
-
+        
         <tr>
             <td>Tempat, Tanggal Lahir</td>
             <td>:</td>

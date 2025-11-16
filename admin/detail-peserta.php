@@ -29,9 +29,9 @@ if (!$p) {
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>DAR EL RASYID - Detail Peserta</title>
 
     <!-- My Icon -->
@@ -39,13 +39,13 @@ if (!$p) {
         href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
 
     <!-- SweetAlert -->
-    <link rel="stylesheet" href="../swalert/sweetalert2.min.css">
+    <link rel="stylesheet" href="../swalert/sweetalert2.min.css" />
     <script src="../swalert/sweetalert2.min.js"></script>
     <script src="../swalert/sweetalert2.all.min.js"></script>
 </head>
@@ -217,13 +217,8 @@ if (!$p) {
                                         </p>
                                     </div>
                                 </div>
-                                <div class="col-md-6">
-                                    <div class="info-item">
-                                        <label class="fw-semibold text-muted small">JURUSAN</label>
-                                        <p class="mb-0 fw-bold fs-5" style="color: #2d5a27;"><?php echo $p->jurusan ?>
-                                        </p>
-                                    </div>
-                                </div>
+                                <!-- JURUSAN DIHILANGKAN -->
+
                                 <div class="col-md-6">
                                     <div class="info-item">
                                         <label class="fw-semibold text-muted small">TEMPAT, TANGGAL LAHIR</label>
@@ -368,62 +363,22 @@ if (!$p) {
                                     <div class="col-md-6">
                                         <label class="fw-semibold text-muted small">BERKAS IJAZAH</label>
                                         <p class="mb-0">
-                                            <?php if ($p->berkas_ijazah_smp != NULL): ?>
-                                                <a href="../ijazah/<?= $p->berkas_ijazah_smp ?>"
-                                                    class="btn btn-sm rounded-pill px-3" target="_blank" style="background: linear-gradient(135deg, #28a745, #1e7e34); 
-                                                          border: none; color: white;">
-                                                    <i class="bi bi-download me-1"></i>Download
-                                                </a>
-                                            <?php else: ?>
-                                                <span class="badge rounded-pill px-3 py-2"
-                                                    style="background: linear-gradient(135deg, #dc3545, #c82333); color: white;">
-                                                    <i class="bi bi-exclamation-triangle-fill me-1"></i>Belum Upload
-                                                </span>
-                                            <?php endif; ?>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- SMA/SMK -->
-                            <div class="education-item p-3 rounded-3"
-                                style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); border-left: 4px solid #6f42c1;">
-                                <h6 class="fw-bold mb-3" style="color: #2d5a27;">
-                                    <i class="bi bi-building me-2"></i>SMA/SMK
-                                </h6>
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <label class="fw-semibold text-muted small">NILAI IJAZAH</label>
-                                        <p class="mb-2">
-                                            <span class="badge rounded-pill px-3 py-2" style="background: linear-gradient(135deg, #6f42c1, #59359a); 
-                                                         color: white; font-weight: bold; font-size: 14px;">
-                                                <i class="bi bi-star-fill me-1"></i><?php echo $p->nilai_ijazah_smk ?>
+                                        <?php if ($p->berkas_ijazah_smp != NULL): ?>
+                                            <a href="../ijazah/<?php echo urlencode($p->berkas_ijazah_smp); ?>"
+                                            class="btn btn-sm rounded-pill px-3" target="_blank"
+                                            style="background: linear-gradient(135deg, #28a745, #1e7e34); border: none; color: white;">
+                                            <i class="bi bi-download me-1"></i>Download</a>
+                                        <?php else: ?>
+                                            <span class="badge rounded-pill px-3 py-2"
+                                                style="background: linear-gradient(135deg, #dc3545, #c82333); color: white;">
+                                                <i class="bi bi-exclamation-triangle-fill me-1"></i>Belum Upload
                                             </span>
-                                        </p>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <label class="fw-semibold text-muted small">BERKAS IJAZAH</label>
-                                        <p class="mb-0">
-                                            <?php if ($p->berkas_ijazah_smk != NULL): ?>
-                                                <a href="../ijazah/<?= $p->berkas_ijazah_smk ?>"
-                                                    class="btn btn-sm rounded-pill px-3" target="_blank" style="background: linear-gradient(135deg, #28a745, #1e7e34); 
-                                                          border: none; color: white;">
-                                                    <i class="bi bi-download me-1"></i>Download
-                                                </a>
-                                            <?php else: ?>
-                                                <span class="badge rounded-pill px-3 py-2"
-                                                    style="background: linear-gradient(135deg, #dc3545, #c82333); color: white;">
-                                                    <i class="bi bi-exclamation-triangle-fill me-1"></i>Belum Upload
-                                                </span>
-                                            <?php endif; ?>
+                                        <?php endif; ?>
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-
+                          
                 <!-- Right Column - Photo & Quick Actions -->
                 <div class="col-lg-4">
                     <!-- Photo Card -->
@@ -589,7 +544,6 @@ if (!$p) {
                 }
             }).then((result) => {
                 if (result.isConfirmed) {
-                    // Show loading
                     Swal.fire({
                         title: 'Memproses...',
                         text: 'Sedang memproses penerimaan pendaftaran',
@@ -600,8 +554,6 @@ if (!$p) {
                             Swal.showLoading();
                         }
                     });
-
-                    // Redirect to accept page
                     setTimeout(() => {
                         window.location.href = '../admin/terima.php?id=<?php echo $_GET['id'] ?>';
                     }, 1500);
@@ -625,7 +577,6 @@ if (!$p) {
                 }
             }).then((result) => {
                 if (result.isConfirmed) {
-                    // Show loading
                     Swal.fire({
                         title: 'Memproses...',
                         text: 'Sedang memproses penolakan pendaftaran',
@@ -636,8 +587,6 @@ if (!$p) {
                             Swal.showLoading();
                         }
                     });
-
-                    // Redirect to reject page
                     setTimeout(() => {
                         window.location.href = '../admin/tolak.php?id=<?php echo $_GET['id'] ?>';
                     }, 1500);
@@ -647,12 +596,9 @@ if (!$p) {
 
         // Enhanced hover effects for buttons
         document.addEventListener('DOMContentLoaded', function () {
-            // Add smooth scroll to top when page loads
             window.scrollTo({ top: 0, behavior: 'smooth' });
 
-            // Add animation to cards on scroll
             const cards = document.querySelectorAll('.card');
-
             const observerOptions = {
                 threshold: 0.1,
                 rootMargin: '0px 0px -100px 0px'
@@ -666,12 +612,9 @@ if (!$p) {
                 });
             }, observerOptions);
 
-            cards.forEach(card => {
-                observer.observe(card);
-            });
+            cards.forEach(card => observer.observe(card));
         });
 
-        // Add CSS animation
         const style = document.createElement('style');
         style.textContent = `
             @keyframes fadeInUp {
@@ -684,21 +627,17 @@ if (!$p) {
                     transform: translateY(0);
                 }
             }
-            
             .info-item {
                 transition: all 0.3s ease;
                 padding: 0.5rem;
                 border-radius: 8px;
             }
-            
             .info-item:hover {
                 background: rgba(45, 90, 39, 0.05);
             }
-            
             .education-item {
                 transition: all 0.3s ease;
             }
-            
             .education-item:hover {
                 transform: translateX(5px);
                 box-shadow: 0 5px 15px rgba(0,0,0,0.1);

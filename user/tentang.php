@@ -559,8 +559,8 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800', 'Perpustakaan', 'Suasana tenang di perpustakaan pondok')">
-                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800" alt="Perpustakaan"
+                        onclick="openModal('https://res.cloudinary.com/dfsjw16ba/image/upload/v1752487490/WhatsApp_Image_2025-07-14_at_16.05.34_7023344e_zj4iln.jpg', 'Perpustakaan', 'Suasana tenang di perpustakaan pondok')">
+                        <img src="https://res.cloudinary.com/dfsjw16ba/image/upload/v1752487490/WhatsApp_Image_2025-07-14_at_16.05.34_7023344e_zj4iln.jpg" alt="Perpustakaan"
                             style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Perpustakaan</h5>
@@ -597,8 +597,8 @@ session_start();
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=800', 'Sholat Berjamaah', 'Santri melaksanakan sholat berjamaah di masjid pondok')">
-                        <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=800"
+                        onclick="openModal('https://res.cloudinary.com/dfsjw16ba/image/upload/v1752488093/WhatsApp_Image_2025-07-14_at_16.12.24_0e89eff0_fsgtbe.jpg', 'Sholat Berjamaah', 'Santri melaksanakan sholat berjamaah di masjid pondok')">
+                        <img src="https://res.cloudinary.com/dfsjw16ba/image/upload/v1752488093/WhatsApp_Image_2025-07-14_at_16.12.24_0e89eff0_fsgtbe.jpg"
                             alt="Sholat Berjamaah" style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Sholat Berjamaah</h5>
@@ -690,21 +690,6 @@ session_start();
                             </p>
                         </div>
                     </div>
-
-                    <div class="gallery-item" style="
-                        height: 220px;
-                        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-                        position: relative;
-                    "
-                        onclick="openModal('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800', 'Ruang Makan', 'Ruang makan bersama untuk santri')">
-                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800" alt="Ruang Makan"
-                            style="border-radius: 20px;">
-                        <div class="gallery-overlay">
-                            <h5 style="font-weight: 600; margin-bottom: 10px;">Ruang Makan</h5>
-                            <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Ruang makan bersama untuk santri</p>
-                        </div>
-                    </div>
-
                     <div class="gallery-item" style="
                         height: 220px;
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
@@ -750,51 +735,29 @@ session_start();
                     <i class="bi bi-palette-fill" style="color: #e91e63;"></i>
                     Kegiatan Ekstrakurikuler
                 </h3>
-                <div style="
-                    display: grid;
-                    grid-template-columns: 1fr 1fr 1fr;
-                    gap: 25px;
+               <div style="
+                    display: flex;
+                    justify-content: center;
                     margin-bottom: 20px;
                 ">
                     <div class="gallery-item" style="
-                        height: 280px;
+                        width: 100%;
+                        max-width: 1000px;
+                        height: 400px;
                         box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                         position: relative;
+                        border-radius: 20px;
+                        overflow: hidden;
                     "
-                        onclick="openModal('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800', 'Seni Kaligrafi', 'Santri berlatih seni kaligrafi Arab')">
-                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800" alt="Kaligrafi"
-                            style="border-radius: 20px;">
-                        <div class="gallery-overlay">
-                            <h5 style="font-weight: 600; margin-bottom: 10px;">Seni Kaligrafi</h5>
-                            <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Berlatih seni kaligrafi Arab</p>
-                        </div>
-                    </div>
 
-                    <div class="gallery-item" style="
-                        height: 280px;
-                        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-                        position: relative;
-                    "
-                        onclick="openModal('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800', 'Kegiatan Olahraga', 'Santri bermain sepak bola di lapangan')">
-                        <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800" alt="Olahraga"
+                        onclick="openModal('https://res.cloudinary.com/dfsjw16ba/image/upload/v1752488437/WhatsApp_Image_2025-07-14_at_17.19.33_bbb672a5_qto1gi.jpg', 'Kegiatan Olahraga', 'Santri bermain sepak bola di lapangan')">
+                        <img src="https://res.cloudinary.com/dfsjw16ba/image/upload/v1752488437/WhatsApp_Image_2025-07-14_at_17.19.33_bbb672a5_qto1gi.jpg" alt="Olahraga"
                             style="border-radius: 20px;">
                         <div class="gallery-overlay">
                             <h5 style="font-weight: 600; margin-bottom: 10px;">Kegiatan Olahraga</h5>
                             <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Bermain sepak bola di lapangan</p>
                         </div>
                     </div>
-
-                    <div class="gallery-item" style="
-                        height: 280px;
-                        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-                        position: relative;
-                    "
-                        onclick="openModal('https://images.unsplash.com/photo-1493612276216-ee3925520721?w=800', 'Seni Musik', 'Latihan grup musik islami')">
-                        <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?w=800" alt="Musik"
-                            style="border-radius: 20px;">
-                        <div class="gallery-overlay">
-                            <h5 style="font-weight: 600; margin-bottom: 10px;">Seni Musik</h5>
-                            <p style="margin: 0; font-size: 0.9rem; opacity: 0.9;">Latihan grup musik islami</p>
                         </div>
                     </div>
                 </div>

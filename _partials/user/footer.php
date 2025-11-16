@@ -57,10 +57,17 @@
                     </div>
                     <div class="card-body">
                         <ul class="list-unstyled mb-0">
-                            <li class="mb-3">
-                                <a href="tel:081384566778" class="text-decoration-none">
-                                    <i class="bi bi-telephone text-success me-2"></i>0813-8456-6778
-                                </a>
+                            <li class="mb-5">
+                            <a href="tel:+6281268089007" class="text-decoration-none">
+    <i class="bi bi-telephone text-success me-2"></i>+6281268089007
+</a><br>
+<a href="tel:+6282383960966" class="text-decoration-none">
+    <i class="bi bi-telephone text-success me-2"></i>+6282383960966
+</a><br>
+<a href="tel:+6285274836625" class="text-decoration-none">
+    <i class="bi bi-telephone text-success me-2"></i>+6285274836625
+</a>
+
                             </li>
                             <li>
                                 <a href="mailto:darelrasyid@gmail.com" class="text-decoration-none">

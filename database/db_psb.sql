@@ -2,10 +2,10 @@
 -- version 5.2.0
 -- https://www.phpmyadmin.net/
 --
--- Host: localhost:3306
--- Generation Time: Jul 01, 2022 at 05:23 PM
--- Server version: 5.7.33
--- PHP Version: 7.4.19
+-- Host: 127.0.0.1
+-- Waktu pembuatan: 28 Bulan Mei 2025 pada 17.34
+-- Versi server: 10.4.27-MariaDB
+-- Versi PHP: 7.4.33
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -24,7 +24,7 @@ SET time_zone = "+00:00";
 -- --------------------------------------------------------
 
 --
--- Table structure for table `tb_admin`
+-- Struktur dari tabel `tb_admin`
 --
 
 CREATE TABLE `tb_admin` (
@@ -32,40 +32,40 @@ CREATE TABLE `tb_admin` (
   `nm_admin` varchar(50) NOT NULL,
   `username` varchar(50) NOT NULL,
   `password` varchar(100) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
--- Dumping data for table `tb_admin`
+-- Dumping data untuk tabel `tb_admin`
 --
 
 INSERT INTO `tb_admin` (`id_admin`, `nm_admin`, `username`, `password`) VALUES
-(1, 'Bahrul Anwar', 'admin', '21232f297a57a5a743894a0e4a801fc3');
+(1, 'ADMIN', 'admin', '21232f297a57a5a743894a0e4a801fc3');
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `tb_pembayaran`
+-- Struktur dari tabel `tb_pembayaran`
 --
 
 CREATE TABLE `tb_pembayaran` (
   `id_pembayaran` int(11) NOT NULL,
   `id_pendaftaran` varchar(255) NOT NULL,
   `bukti_pembayaran` varchar(255) NOT NULL,
-  `status_pembayaran` int(11) DEFAULT '0',
-  `tanggal_upload` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+  `status_pembayaran` int(11) DEFAULT 0,
+  `tanggal_upload` timestamp NOT NULL DEFAULT current_timestamp()
+) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 
 --
--- Dumping data for table `tb_pembayaran`
+-- Dumping data untuk tabel `tb_pembayaran`
 --
 
 INSERT INTO `tb_pembayaran` (`id_pembayaran`, `id_pendaftaran`, `bukti_pembayaran`, `status_pembayaran`, `tanggal_upload`) VALUES
-(6, 'P2022-0001', '339730589_dummy-prod-1.jpg', 0, '2022-06-30 11:30:06');
+(6, 'P2022-0001', '339730589_dummy-prod-1.jpg', 1, '2022-06-30 11:30:06');
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `tb_pendaftaran`
+-- Struktur dari tabel `tb_pendaftaran`
 --
 
 CREATE TABLE `tb_pendaftaran` (
@@ -75,7 +75,7 @@ CREATE TABLE `tb_pendaftaran` (
   `jurusan` varchar(50) NOT NULL,
   `nm_peserta` varchar(50) NOT NULL,
   `email` varchar(255) NOT NULL,
-  `status_email` tinyint(1) NOT NULL DEFAULT '0',
+  `status_email` tinyint(1) NOT NULL DEFAULT 0,
   `password` varchar(255) NOT NULL,
   `tmp_lahir` varchar(50) NOT NULL,
   `tgl_lahir` date NOT NULL,
@@ -94,10 +94,10 @@ CREATE TABLE `tb_pendaftaran` (
   `nilai_ijazah_smk` int(5) DEFAULT NULL,
   `status_terima` varchar(100) NOT NULL DEFAULT 'Sedang direview',
   `token_verifikasi` varchar(255) DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
--- Dumping data for table `tb_pendaftaran`
+-- Dumping data untuk tabel `tb_pendaftaran`
 --
 
 INSERT INTO `tb_pendaftaran` (`id_pendaftaran`, `tgl_daftar`, `th_ajaran`, `jurusan`, `nm_peserta`, `email`, `status_email`, `password`, `tmp_lahir`, `tgl_lahir`, `jk`, `agama`, `alamat_jld`, `alamat_keldeskec`, `alamat_kab_kota`, `alamat_provinsi`, `photo`, `berkas_ijazah_sd`, `nilai_ijazah_sd`, `berkas_ijazah_smp`, `nilai_ijazah_smp`, `berkas_ijazah_smk`, `nilai_ijazah_smk`, `status_terima`, `token_verifikasi`) VALUES
@@ -108,43 +108,47 @@ INSERT INTO `tb_pendaftaran` (`id_pendaftaran`, `tgl_daftar`, `th_ajaran`, `juru
 ('P2022-0006', '2022-06-30', '2022/2023', 'Hadist', 'Sed aliqua Elit bl', 'fecuj@mailinator.com', 0, 'f3ed11bbdb94fd9ebdefbaf646ab94d3', 'Quos voluptates porr', '2004-05-05', 'Laki-laki', 'Islam', '', '', '', '', NULL, NULL, 0, NULL, NULL, NULL, NULL, 'Sedang direview', ''),
 ('P2022-0007', '2022-06-30', '2022/2023', 'Ijtihad', 'Quo est Nam quia ut ', 'nutovifi@mailinator.com', 0, 'f3ed11bbdb94fd9ebdefbaf646ab94d3', 'Voluptas veniam ips', '1973-04-27', 'Laki-laki', 'Islam', '', '', '', '', NULL, NULL, 0, NULL, NULL, NULL, NULL, 'Sedang direview', ''),
 ('P2022-0008', '2022-07-01', '2022/2023', 'Ijtihad', 'Reprehenderit quos ', 'xidagave@mailinator.com', 0, 'f3ed11bbdb94fd9ebdefbaf646ab94d3', 'In fuga Laborum eu ', '1993-10-23', 'Perempuan', 'Islam', 'Est voluptates cupi', 'Lorem atque aliquam ', 'Numquam consequatur ', '', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', NULL),
-('P2022-0009', '2022-07-01', '2022/2023', 'Tawasuf', 'Cupidatat aut dolor', 'hacefamomy@mailinator.com', 0, 'f3ed11bbdb94fd9ebdefbaf646ab94d3', 'Quia ipsum ad deleni', '2015-11-21', 'Perempuan', 'Islam', 'Autem quam nulla mol', 'Quo autem minima cor', 'Nobis ut est ut comm', 'Sunt explicabo Quos', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', NULL);
+('P2022-0009', '2022-07-01', '2022/2023', 'Tawasuf', 'Cupidatat aut dolor', 'hacefamomy@mailinator.com', 0, 'f3ed11bbdb94fd9ebdefbaf646ab94d3', 'Quia ipsum ad deleni', '2015-11-21', 'Perempuan', 'Islam', 'Autem quam nulla mol', 'Quo autem minima cor', 'Nobis ut est ut comm', 'Sunt explicabo Quos', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', NULL),
+('P2025-0010', '2025-05-09', '2022/2023', 'Tauhid', 'gabib', 'habibbrazil122@gmail.com', 0, '202cb962ac59075b964b07152d234b70', 'Pekanbaru', '2002-08-07', 'Laki-laki', 'Islam', 'JL,sarwoedhie', 'sail', 'pekanbaru', 'riau', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', NULL),
+('P2025-0011', '2025-05-17', '2022/2023', 'Fiqih', 'juanlico', 'juanlico@gmail.com', 0, '1e6e62234f10a0cfdc0691c673213066', 'Pekanbaru', '2002-01-01', 'Laki-laki', 'Islam', 'jalan juanda', 'sukamundur', 'pekanbaru', 'riau', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', NULL),
+('P2025-0012', '2025-05-25', '2022/2023', 'Fiqih', 'JHONN', 'jhonn12@gmail.com', 0, 'e67938b882d5ed5ef8afa53a7743930b', 'Pekanbaru', '2002-01-01', 'Laki-laki', 'Islam', 'jalan juanda', 'sukamundur', 'pekanbaru', 'riau', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', NULL),
+('P2025-0013', '2025-05-28', '2022/2023', 'Fiqih', 'Habib Nurjaman', 'habibbrazil12@gmail.com', 0, '3573dd3c8f7fa2075538bb9c8a3a4d48', 'Pekanbaru', '2025-05-28', 'Laki-laki', 'Islam', 'jalan juanda', 'sukamundur', 'pekanbaru', 'riau', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Sedang direview', '96fbd078cf4c66a0a7248804e3ced8aa87fa628f7e780e10b8d4072377dcc2fe');
 
 --
 -- Indexes for dumped tables
 --
 
 --
--- Indexes for table `tb_admin`
+-- Indeks untuk tabel `tb_admin`
 --
 ALTER TABLE `tb_admin`
   ADD PRIMARY KEY (`id_admin`);
 
 --
--- Indexes for table `tb_pembayaran`
+-- Indeks untuk tabel `tb_pembayaran`
 --
 ALTER TABLE `tb_pembayaran`
   ADD PRIMARY KEY (`id_pembayaran`),
   ADD UNIQUE KEY `id_pendaftaran` (`id_pendaftaran`);
 
 --
--- Indexes for table `tb_pendaftaran`
+-- Indeks untuk tabel `tb_pendaftaran`
 --
 ALTER TABLE `tb_pendaftaran`
   ADD PRIMARY KEY (`id_pendaftaran`);
 
 --
--- AUTO_INCREMENT for dumped tables
+-- AUTO_INCREMENT untuk tabel yang dibuang
 --
 
 --
--- AUTO_INCREMENT for table `tb_admin`
+-- AUTO_INCREMENT untuk tabel `tb_admin`
 --
 ALTER TABLE `tb_admin`
   MODIFY `id_admin` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `tb_pembayaran`
+-- AUTO_INCREMENT untuk tabel `tb_pembayaran`
 --
 ALTER TABLE `tb_pembayaran`
   MODIFY `id_pembayaran` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;

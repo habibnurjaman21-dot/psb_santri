@@ -17,9 +17,9 @@ if ($_SESSION['stat_login'] != true) {
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>DAR EL RASYID - Dashboard Admin</title>
 
     <!-- My Icon -->
@@ -27,25 +27,22 @@ if ($_SESSION['stat_login'] != true) {
         href="https://res.cloudinary.com/dogk4myr7/image/upload/v1748345371/loogooo-removebg-preview_xua7ay.png" />
 
     <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
 
     <!-- Highcharts -->
     <script src="https://code.highcharts.com/highcharts.js"></script>
     <script src="https://code.highcharts.com/modules/exporting.js"></script>
     <script src="https://code.highcharts.com/modules/export-data.js"></script>
     <script src="https://code.highcharts.com/modules/accessibility.js"></script>
-    <script src="https://code.highcharts.com/modules/data.js"></script>
-    <script src="https://code.highcharts.com/modules/drilldown.js"></script>
 </head>
 
 <body style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); min-height: 100vh;">
 
     <?php include('../_partials/admin/navbar.php'); ?>
 
-    <!-- Enhanced Content Section -->
     <div class="mt-5 pt-5">
         <!-- Welcome Section -->
         <div class="container mb-5">
@@ -94,30 +91,9 @@ if ($_SESSION['stat_login'] != true) {
             </div>
 
             <!-- Charts Row -->
-            <div class="row g-4">
-                <!-- Chart 1: Berdasarkan Jurusan -->
-                <div class="col-lg-4">
-                    <div class="card border-0 shadow-lg h-100" style="border-radius: 20px; 
-                                transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; 
-                                     this.style.boxShadow='0 15px 35px rgba(0,0,0,0.1)'" onmouseout="this.style.transform='translateY(0)'; 
-                                    this.style.boxShadow='0 5px 20px rgba(0,0,0,0.08)'">
-                        <div class="card-header border-0 text-center py-4" style="background: linear-gradient(135deg, #2d5a27 0%, #1a5f3f 100%); 
-                                    border-radius: 20px 20px 0 0; 
-                                    color: white;">
-                            <h5 class="card-title mb-0 fw-bold">
-                                <i class="bi bi-book-fill me-2"></i>Berdasarkan Jurusan
-                            </h5>
-                        </div>
-                        <div class="card-body p-4">
-                            <figure class="highcharts-figure">
-                                <div id="container2"></div>
-                            </figure>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Chart 2: Berdasarkan Jenis Kelamin -->
-                <div class="col-lg-4">
+            <div class="row g-4 justify-content-center">
+                <!-- Chart 1: Berdasarkan Jenis Kelamin -->
+                <div class="col-lg-6">
                     <div class="card border-0 shadow-lg h-100" style="border-radius: 20px; 
                                 transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; 
                                      this.style.boxShadow='0 15px 35px rgba(0,0,0,0.1)'" onmouseout="this.style.transform='translateY(0)'; 
@@ -137,8 +113,8 @@ if ($_SESSION['stat_login'] != true) {
                     </div>
                 </div>
 
-                <!-- Chart 3: Berdasarkan Status Penerimaan -->
-                <div class="col-lg-4">
+                <!-- Chart 2: Berdasarkan Status Penerimaan -->
+                <div class="col-lg-6">
                     <div class="card border-0 shadow-lg h-100" style="border-radius: 20px; 
                                 transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; 
                                      this.style.boxShadow='0 15px 35px rgba(0,0,0,0.1)'" onmouseout="this.style.transform='translateY(0)'; 
@@ -159,15 +135,13 @@ if ($_SESSION['stat_login'] != true) {
                 </div>
             </div>
         </div>
-
-
-
     </div>
 
     <?php include('../_partials/admin/footer.php'); ?>
 
     <!-- Bootstrap Bundle JS -->
     <script src="../js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 <?php
@@ -176,60 +150,30 @@ $totalData = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran`";
 $totalData2 = mysqli_query($conn, $totalData);
 $fixTotal = mysqli_fetch_object($totalData2);
 
-$perempuan = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jk='Perempuan'";
+$perempuan = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` WHERE jk='Perempuan'";
 $resultPerempuan = mysqli_query($conn, $perempuan);
 $rowPerempuan = mysqli_fetch_object($resultPerempuan);
-$persentaseP = ($fixTotal->total > 0) ? ($rowPerempuan->total / $fixTotal->total) * 100 : 0;
 
-$laki = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jk='Laki-laki'";
+$laki = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` WHERE jk='Laki-laki'";
 $resultLaki = mysqli_query($conn, $laki);
 $rowLaki = mysqli_fetch_object($resultLaki);
-$persentaseL = ($fixTotal->total > 0) ? ($rowLaki->total / $fixTotal->total) * 100 : 0;
 
 // Status penerimaan
-$terima = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where status_terima='Diterima'";
+$terima = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` WHERE status_terima='Diterima'";
 $terimaHasil = mysqli_query($conn, $terima);
 $fixTerima = mysqli_fetch_object($terimaHasil);
 
-$tolak = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where status_terima='Tidak Diterima'";
+$tolak = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` WHERE status_terima='Tidak Diterima'";
 $tolakHasil = mysqli_query($conn, $tolak);
 $fixTolak = mysqli_fetch_object($tolakHasil);
 
-$review = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where status_terima='Sedang direview'";
+$review = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` WHERE status_terima='Sedang direview'";
 $reviewHasil = mysqli_query($conn, $review);
 $fixReview = mysqli_fetch_object($reviewHasil);
-
-// Jurusan data
-$f = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jurusan='Fiqih'";
-$fi = mysqli_query($conn, $f);
-$fiq = mysqli_fetch_object($fi);
-
-$t = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jurusan='Tauhid'";
-$ta = mysqli_query($conn, $t);
-$tau = mysqli_fetch_object($ta);
-
-$a = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jurusan='Al-Quran'";
-$al = mysqli_query($conn, $a);
-$alq = mysqli_fetch_object($al);
-
-$h = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jurusan='Hadist'";
-$ha = mysqli_query($conn, $h);
-$had = mysqli_fetch_object($ha);
-
-$i = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jurusan='Ijtihad'";
-$ij = mysqli_query($conn, $i);
-$ijt = mysqli_fetch_object($ij);
-
-$w = "SELECT COUNT(`id_pendaftaran`) AS total FROM `tb_pendaftaran` where jurusan='Tawasuf'";
-$wa = mysqli_query($conn, $w);
-$was = mysqli_fetch_object($wa);
 ?>
 
-</html>
-
-<!-- Enhanced Charts Scripts -->
+<!-- Highcharts Scripts -->
 <script>
-    // Set theme colors for DAR EL RASYID
     Highcharts.setOptions({
         colors: ['#2d5a27', '#1a5f3f', '#ffd700', '#28a745', '#17a2b8', '#6f42c1', '#e83e8c', '#fd7e14'],
         chart: {
@@ -292,54 +236,7 @@ $was = mysqli_fetch_object($wa);
         }]
     });
 
-    // Chart 2: Jurusan (Column Chart)
-    Highcharts.chart('container2', {
-        chart: {
-            type: 'column',
-            backgroundColor: 'transparent'
-        },
-        title: {
-            text: '',
-            style: { fontSize: '16px', fontWeight: 'bold', color: '#2d5a27' }
-        },
-        xAxis: {
-            type: 'category',
-            labels: {
-                rotation: -45,
-                style: { fontSize: '11px', fontFamily: 'Arial, sans-serif' }
-            }
-        },
-        yAxis: {
-            min: 0,
-            title: { text: 'Jumlah Pendaftar', style: { color: '#2d5a27' } }
-        },
-        legend: { enabled: false },
-        tooltip: {
-            pointFormat: '<b>{point.y} Pendaftar</b>'
-        },
-        plotOptions: {
-            column: {
-                colorByPoint: true,
-                dataLabels: {
-                    enabled: true,
-                    style: { fontSize: '11px', fontWeight: 'bold', color: 'white' }
-                }
-            }
-        },
-        series: [{
-            name: 'Jurusan',
-            data: [
-                ['Fiqih', <?= $fiq->total ?>],
-                ['Tauhid', <?= $tau->total ?>],
-                ['Al-Quran', <?= $alq->total ?>],
-                ['Hadist', <?= $had->total ?>],
-                ['Ijtihad', <?= $ijt->total ?>],
-                ['Tawasuf', <?= $was->total ?>]
-            ]
-        }]
-    });
-
-    // Chart 3: Status Penerimaan (Column Chart)
+    // Chart 2: Status Penerimaan (Column Chart)
     Highcharts.chart('container3', {
         chart: {
             type: 'column',

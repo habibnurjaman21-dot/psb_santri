@@ -199,7 +199,7 @@ if (isset($_SESSION["stat_login"])) {
                         <h6 class="text-uppercase mb-3" style="color: #ffd700;">Hubungi Kami</h6>
                         <ul class="list-unstyled">
                             <li class="mb-2">
-                                <i class="bi bi-telephone"></i> 0813-8456-6778
+                                <i class="bi bi-telephone"></i> +6281268089007‬ 
                             </li>
                             <li class="mb-2">
                                 <i class="bi bi-envelope"></i> darelrasyid@gmail.com

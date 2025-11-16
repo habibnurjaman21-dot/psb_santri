@@ -20,13 +20,31 @@ $row = mysqli_fetch_array($get_pendaftar);
 $verifkasi_email = $row['status_email'];
 $get_pembayaran = mysqli_query($conn, "SELECT * FROM tb_pembayaran WHERE id_pendaftaran='$id_pendaftaran'");
 $bayar = mysqli_fetch_array($get_pembayaran);
-$sts_pembayaran = $bayar['status_pembayaran'];
+
+// Cegah undefined index jika belum ada data pembayaran
+if ($bayar && isset($bayar['status_pembayaran'])) {
+    $sts_pembayaran = $bayar['status_pembayaran'];
+} else {
+    $sts_pembayaran = 0;
+    $bayar = [];
+}
+
 if ($sts_pembayaran == 0) {
     $status_pembayaran = 'Belum terverifikasi';
 } else {
     $status_pembayaran = 'Selesai';
 }
-;
+
+// Fungsi cek apakah bukti pembayaran sudah ada di database
+function cek_bukti_pembayaran($id_pendaftaran, $conn)
+{
+    $id = mysqli_real_escape_string($conn, $id_pendaftaran);
+    $query = "SELECT * FROM tb_pembayaran WHERE id_pendaftaran = '$id'";
+    if ($result = mysqli_query($conn, $query)) {
+        return mysqli_num_rows($result);
+    }
+    return 0;
+}
 
 // Jika tombol submit ditekan
 if (isset($_POST['submit'])) {
@@ -35,51 +53,53 @@ if (isset($_POST['submit'])) {
     $ekstensi = array('png', 'jpg', 'jpeg');
     $filename = $_FILES['bukti_pembayaran']['name'];
     $ukuran = $_FILES['bukti_pembayaran']['size'];
-    $ext = pathinfo($filename, PATHINFO_EXTENSION);
+    $ext = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
     $bukti_pembayaran = $rand . '_' . $filename;
 
-    function cek_bukti_pembayaran($id_pendaftaran, $conn)
-    {
-        $id = mysqli_real_escape_string($conn, $id_pendaftaran);
-        $query = "SELECT * FROM tb_pembayaran WHERE id_pendaftaran = '$id'";
-        if ($result = mysqli_query($conn, $query))
-            return mysqli_num_rows($result);
+    // Validasi ekstensi file
+    if (!in_array($ext, $ekstensi)) {
+        echo '<script>alert("Format file tidak didukung. Hanya JPG, JPEG, PNG yang diizinkan.");history.back();</script>';
+        exit;
     }
+
+    // Validasi ukuran file maksimal 5MB
+    if ($ukuran > 5 * 1024 * 1024) {
+        echo '<script>alert("Ukuran file terlalu besar. Maksimal 5MB.");history.back();</script>';
+        exit;
+    }
+
     if (cek_bukti_pembayaran($id_pendaftaran, $conn) == 0) {
+        // Insert data baru
         $sql = "INSERT INTO tb_pembayaran (id_pendaftaran,bukti_pembayaran,status_pembayaran)
-    VALUES ( 
-        '" . $id_pendaftaran . "',
-        '" . $bukti_pembayaran . "',
-        '" . 0 . "'
-    )";
+                VALUES ('$id_pendaftaran', '$bukti_pembayaran', '0')";
 
         $input = mysqli_query($conn, $sql);
-        if ($input):
-            unlink('../user/bukti_pembayaran/' . $bayar['bukti_pembayaran']);
+        if ($input) {
+            // Tidak perlu hapus file lama saat insert pertama kali
             move_uploaded_file($_FILES['bukti_pembayaran']['tmp_name'], '../user/bukti_pembayaran/' . $bukti_pembayaran);
             echo '<script>alert("Berhasil Mengupload File");</script>';
-            echo '<script>window.location="bukti-pembayaran"</script>';
-            // Jika gagal menginsert data siswa maka tampilkan kata huft, dan tampilkan errornya kenapa
-        else:
+            echo '<script>window.location="bukti-pembayaran.php"</script>';
+        } else {
             echo 'Huft ' . mysqli_error($conn);
-        endif;
+        }
     } else {
-        $sql = "UPDATE tb_pembayaran SET bukti_pembayaran='$bukti_pembayaran' WHERE id_pendaftaran='$id_pendaftaran'";
+        // Update data yang sudah ada
+        // Cek file lama ada sebelum hapus supaya tidak error
+        if (!empty($bayar['bukti_pembayaran']) && file_exists('../user/bukti_pembayaran/' . $bayar['bukti_pembayaran'])) {
+            unlink('../user/bukti_pembayaran/' . $bayar['bukti_pembayaran']);
+        }
 
+        $sql = "UPDATE tb_pembayaran SET bukti_pembayaran='$bukti_pembayaran' WHERE id_pendaftaran='$id_pendaftaran'";
         $input = mysqli_query($conn, $sql);
-        if ($input):
-            unlink('../user/bukti_pembayaran.php' . $bayar['bukti_pembayaran']);
-            move_uploaded_file($_FILES['bukti_pembayaran']['tmp_name'], '../user/bukti_pembayaran/' . $rand . '_' . $filename);
+        if ($input) {
+            move_uploaded_file($_FILES['bukti_pembayaran']['tmp_name'], '../user/bukti_pembayaran/' . $bukti_pembayaran);
             echo '<script>alert("Berhasil Mengupload File");</script>';
             echo '<script>window.location="bukti-pembayaran.php"</script>';
-            // Jika gagal menginsert data siswa maka tampilkan kata huft, dan tampilkan errornya kenapa
-        else:
+        } else {
             echo 'Huft ' . mysqli_error($conn);
-        endif;
+        }
     }
 }
-
-
 ?>
 
 <!DOCTYPE html>
@@ -454,7 +474,7 @@ if (isset($_POST['submit'])) {
                             </small>
                         </div>
 
-                        <?php if ($bayar['status_pembayaran'] == 0 && $row['status_terima'] == 'Diterima'): ?>
+                        <?php if ($sts_pembayaran == 0 && $row['status_terima'] == 'Diterima'): ?>
 
                             <!-- Upload Form -->
                             <div style="margin-bottom: 30px;">
